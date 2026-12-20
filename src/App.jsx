@@ -1,20 +1,13 @@
 
-import ContentRating from "./Components/ContentRating";
+import './App.css'
+import EventPlanner from './Components/EventPlanner'
 
-function App(props) {
-  const currDate = new Date();
-
+function App() {
   return (
-    <div>
-      <ContentRating />
-
-      <h1>Hello, world!</h1>
-
-      <h2>
-        The time now is {currDate.toLocaleTimeString()}.
-      </h2>
-    </div>
-  );
+ <>
+ <EventPlanner/>
+ </>
+  )
 }
 
-export default App;
+export default App
