@@ -1,10 +1,18 @@
+
+import ContentRating from "./Components/ContentRating";
+
 function App(props) {
   const currDate = new Date();
 
   return (
     <div>
+      <ContentRating />
+
       <h1>Hello, world!</h1>
-      <h2>The time now is {currDate.toLocaleTimeString()}.</h2>
+
+      <h2>
+        The time now is {currDate.toLocaleTimeString()}.
+      </h2>
     </div>
   );
 }
